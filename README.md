@@ -15,6 +15,7 @@ Développeur web, je crée des interfaces responsives avec HTML, CSS et JavaScri
 | --- | --- | --- |
 | GOAT Energy + Performance | Site vitrine présentant une gamme de produits énergétiques. | [Code](https://github.com/aammiinee/goat-energy) · [Démo](https://aammiinee.github.io/goat-energy/) |
 | Raja Store | Interface web de boutique avec HTML, CSS et JavaScript. | [Code](https://github.com/aammiinee/RAJA-STORE) · [Démo](https://aammiinee.github.io/RAJA-STORE/) |
+| ISTA Roches Noires (OFPPT) | Portail web statique réalisé en collaboration avec [abouarchedev](https://github.com/abouarchedev). | [Code du projet](https://github.com/abouarchedev/Site-web-statique-ista-roches-noires) |
 
 ## Me contacter
 
